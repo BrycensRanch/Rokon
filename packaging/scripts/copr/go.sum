@@ -1,2 +1,4 @@
 github.com/sethvargo/go-githubactions v1.3.0 h1:Kg633LIUV2IrJsqy2MfveiED/Ouo+H2P0itWS0eLh8A=
 github.com/sethvargo/go-githubactions v1.3.0/go.mod h1:7/4WeHgYfSz9U5vwuToCK9KPnELVHAhGtRwLREOQV80=
+github.com/sethvargo/go-githubactions v1.5.0 h1:/i3V6e4/A7MwcZly5mvYJ643jENGx+U+mLltasfcBsA=
+github.com/sethvargo/go-githubactions v1.5.0/go.mod h1:hPxF/T55F3L347jwIUjtz6CDMg8QMpBhxNkTQVVl7/g=
